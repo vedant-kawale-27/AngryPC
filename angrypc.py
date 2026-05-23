@@ -253,8 +253,18 @@ class HandGestureShutdown:
         print("\n" + "="*50)
         print("SHUTDOWN INITIATED!")
         print("="*50)
-        # TEST MODE: keep detection flow, but do not actually power off.
+        # ---------------------------------------------------------------
+        # TEST MODE — remove or comment out the line below to disable it
         print("TEST MODE: Shutdown command skipped.")
+        # ---------------------------------------------------------------
+
+        # ENABLE SHUTDOWN (be careful!) ---------------------------------
+        # uncomment the lines below
+        #import os
+        # uncomment ONE line below based on your OS:
+        # os.system("shutdown /s /t 1")      # Windows
+        # os.system("sudo shutdown -h now")  # macOS / Linux
+        # ---------------------------------------------------------------
     
     def shutdown_with_confirmation(self):
         """Shutdown when confirmed by gesture hold"""
