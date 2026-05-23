@@ -1,0 +1,8 @@
+# Virtual environments
+venv311/
+.venv311/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
