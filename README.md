@@ -17,28 +17,13 @@ Show your webcam **"the gesture"** and your PC shuts itself down on the spot. No
 
 ---
 
-## 📁 File Structure
 
-```
-angrypc/
-│
-├── angrypc.py          # Main program — gesture detection + shutdown logic
-├── requirements.txt    # Python dependencies
-└── README.md           # You're reading it
-```
-
----
 
 ## 🔧 Requirements
 
-- Python 3.8+
+- Python 3.9-3.12 (MediaPipe-supported)
 - Webcam
 
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
 
 | Package | Version |
 |---|---|
@@ -52,14 +37,54 @@ pip install -r requirements.txt
 
 ## 🚀 Running the Program
 
+1. Clone the repository and enter the project folder:
+
+```bash
+git clone https://github.com/vedant-kawale-27/AngryPC.git
+cd AngryPC
+```
+
+2. Open a terminal in the project folder (`AngryPC`).
+3. (Recommended) Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+If you have multiple Python versions installed, create it with a specific version:
+
+```bash
+py -3.xx -m venv venv
+```
+eg. `python -3.11 -m venv venv` "Make sure the version you use is MediaPipe-supported (see Requirements above)."
+
+
+4. Activate the virtual environment:
+
+Windows (Command Promt):
+```powershell
+.\venv\Scripts\activate.bat
+```
+
+macOS/Linux:
+```bash
+source venv/bin/activate
+```
+
+5. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+6. Start the program:
+
 ```bash
 python angrypc.py
 ```
 
-That's it. Your webcam opens. Show the gesture. Watch it go.
-
-**To quit without triggering shutdown:** Press `Q`
-
+7. Your webcam opens. Show the configured gesture to trigger the action.
+8. To quit safely without triggering shutdown, press `Q`.
 ---
 
 ## ⚙️ Configuration
@@ -109,6 +134,18 @@ os.system("sudo shutdown -h now")
 
 ---
 
+## 📁 File Structure
+
+```
+angrypc/
+│
+├── angrypc.py          # Main program — gesture detection + shutdown logic
+├── requirements.txt    # Python dependencies
+└── README.md           # You're reading it
+```
+
+---
+
 ## ⚠️ Disclaimer
 
 This is a fun project. Use responsibly. Save your work before testing. The author is not responsible for unsaved documents, lost progress, or your PC's hurt feelings.
@@ -118,3 +155,4 @@ This is a fun project. Use responsibly. Save your work before testing. The autho
 ## 📄 License
 
 MIT — do whatever you want, just don't blame us.
+
